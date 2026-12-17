@@ -416,3 +416,9 @@ dicabut; ikon kaca bening & notifikasi v7.9 tetap. Riwayat versi tersebut tetap 
 
 - Jam realtime di bilah status paling atas (pojok kiri) dihilangkan. Indikator sumber waktu ("Waktu server") tetap di kanan; jam & tanggal di kartu header Beranda tidak berubah.
 - Berkas yang diubah: `index.html` (versi 9.18), `sw.js` (cache v58).
+
+## Pembaruan v9.19 — bilah "Waktu server" di pojok kanan atas dihapus
+
+- Bilah status paling atas dihilangkan seluruhnya (indikator "Waktu server"). Sebagai gantinya ada spasi transparan setinggi area takik/status bar HP (`env(safe-area-inset-top)`), sehingga konten tidak tertutup notch di iPhone.
+- Info sumber & selisih waktu tetap bisa dilihat di Profil → **Waktu & sinkronisasi**.
+- Berkas yang diubah: `index.html` (versi 9.19), `sw.js` (cache v59).
