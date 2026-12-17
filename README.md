@@ -422,3 +422,11 @@ dicabut; ikon kaca bening & notifikasi v7.9 tetap. Riwayat versi tersebut tetap 
 - Bilah status paling atas dihilangkan seluruhnya (indikator "Waktu server"). Sebagai gantinya ada spasi transparan setinggi area takik/status bar HP (`env(safe-area-inset-top)`), sehingga konten tidak tertutup notch di iPhone.
 - Info sumber & selisih waktu tetap bisa dilihat di Profil → **Waktu & sinkronisasi**.
 - Berkas yang diubah: `index.html` (versi 9.19), `sw.js` (cache v59).
+
+## Pembaruan v9.20 — menu Riwayat Pemakaian
+
+- Kartu **Riwayat Pemakaian** baru di Beranda (di bawah Approval), plus tombol **Pemakaian** di deret tombol bawah Beranda.
+- Halaman Pemakaian menghitung barang terpakai dari **penurunan stok antar-update** di sheet Checklist (stok update sebelumnya − stok update baru), per barang per kotak. Update pertama tahun ini dibandingkan dengan update terakhir tahun sebelumnya bila tab tahun lalu ada. Kenaikan stok (pengisian ulang) tidak dihitung sebagai pemakaian.
+- Isi halaman: pilihan **Tahun** dan **Kotak** (semua / per kotak), ringkasan total terpakai, terpakai bulan berjalan, dan barang paling sering terpakai, grafik batang per bulan, serta daftar per bulan (kotak, barang, stok lama → baru, jumlah terpakai).
+- Tidak perlu perubahan Apps Script atau sheet baru.
+- Berkas yang diubah: `index.html` (versi 9.20), `sw.js` (cache v60).
