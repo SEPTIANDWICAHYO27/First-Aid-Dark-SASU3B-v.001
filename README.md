@@ -411,3 +411,8 @@ dicabut; ikon kaca bening & notifikasi v7.9 tetap. Riwayat versi tersebut tetap 
 - Sebelumnya peran harus tertulis persis `Admin` atau `Approver`. Isi seperti **`Admin (Approver)`**, `Approver 1`, atau `Penyetuju` dianggap User, sehingga menu & halaman Approval tidak muncul dan backend menolak keputusan.
 - Kini aplikasi (`index.html`, `notif.js`) dan backend (`Code.gs`, fungsi `P3K_peranApprover`) mengenali kata utuh **Admin / Approver / Approval / Penyetuju** di mana pun dalam kolom Role (huruf besar/kecil bebas). "Administrasi" tidak ikut terhitung.
 - Berkas yang diubah: `index.html` (versi 9.17), `notif.js`, `sw.js` (cache v57), `apps-script/Code.gs` (**perlu Deploy → Manage deployments → Edit → New version**).
+
+## Pembaruan v9.18 — jam di pojok kiri atas dihapus
+
+- Jam realtime di bilah status paling atas (pojok kiri) dihilangkan. Indikator sumber waktu ("Waktu server") tetap di kanan; jam & tanggal di kartu header Beranda tidak berubah.
+- Berkas yang diubah: `index.html` (versi 9.18), `sw.js` (cache v58).
