@@ -430,3 +430,11 @@ dicabut; ikon kaca bening & notifikasi v7.9 tetap. Riwayat versi tersebut tetap 
 - Isi halaman: pilihan **Tahun** dan **Kotak** (semua / per kotak), ringkasan total terpakai, terpakai bulan berjalan, dan barang paling sering terpakai, grafik batang per bulan, serta daftar per bulan (kotak, barang, stok lama → baru, jumlah terpakai).
 - Tidak perlu perubahan Apps Script atau sheet baru.
 - Berkas yang diubah: `index.html` (versi 9.20), `sw.js` (cache v60).
+
+## Pembaruan v9.21 — History update stok di Profil
+
+- Bagian baru **History update stok** di tab Profil (di bawah Approval), membaca sheet **Log** baris beraksi `Update stok`, terbaru di atas.
+- Filter **Semua** / **Saya** (Saya = kolom User diawali NIK akun yang login), masing-masing dengan jumlah baris.
+- Tiap baris: nomor kotak, bulan, isi update (jumlah stok & expired date), tanda **+ Foto** bila update menyertakan foto, nama petugas, dan waktu. Tampil 8 baris, tombol "Tampilkan … lagi" untuk berikutnya.
+- Tidak perlu perubahan Apps Script atau sheet.
+- Berkas yang diubah: `index.html` (versi 9.21), `sw.js` (cache v61).
