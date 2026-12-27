@@ -451,3 +451,9 @@ dicabut; ikon kaca bening & notifikasi v7.9 tetap. Riwayat versi tersebut tetap 
 - Tanda **Online / Offline** (bisa diketuk) dipindah dari Profil ke **pojok kanan atas** aplikasi, di luar area gulir, sehingga selalu terlihat di semua tab (Beranda, Kotak, Dokumen, Profil, dan halaman di dalamnya) setelah login.
 - Fungsi tetap: sekali ketuk = sinkron jam & data, hubungkan ulang backend, kirim antrean. Warna mengikuti keadaan (hijau Online, kuning Online · n antrean, cyan Menyinkron…, merah Offline).
 - Berkas yang diubah: `index.html` (versi 9.23), `sw.js` (cache v63).
+
+## Pembaruan v9.24 — bagian "Waktu & sinkronisasi" di Profil dihapus
+
+- Daftar *Waktu & sinkronisasi* (sumber waktu, waktu sekarang, selisih jam, kalibrasi, data sheet ditarik, status backend, antrean) dihapus dari Profil. Status koneksi & antrean cukup dilihat dari tanda **Online** di pojok kanan atas; ketuk untuk sinkron.
+- Jam tetap dikalibrasi otomatis ke server Google Sheets di latar belakang. Pesan galat backend tetap muncul bila sesi gagal.
+- Berkas yang diubah: `index.html` (versi 9.24), `sw.js` (cache v64).
