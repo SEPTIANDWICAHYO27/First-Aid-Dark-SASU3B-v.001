@@ -518,3 +518,9 @@ dicabut; ikon kaca bening & notifikasi v7.9 tetap. Riwayat versi tersebut tetap 
 
 - Kartu **Monitoring pengecekan kotak P3K** (v9.32) dihapus dari Beranda beserta perhitungannya. Timeline status kelengkapan (neon) dan kartu lain tetap.
 - Berkas yang diubah: `index.html` (versi 9.33), `sw.js` (cache v73).
+
+## Pembaruan v9.34 — Timeline status pengecekan tiap kotak per bulan
+
+- Kartu baru **Status pengecekan tiap kotak** di Beranda, di bawah Timeline status kelengkapan (gaya & warna neon sama).
+- Satu baris per kotak × 12 bulan: **hijau neon** lengkap (stok + foto), **kuning neon** sebagian (baru stok atau baru foto), **merah neon** belum dicek, garis putus-putus untuk bulan yang belum tiba. Nomor kotak berwarna sesuai status bulan berjalan; angka di kanan = jumlah bulan lengkap (mis. 7/12). Sentuh lama / arahkan mouse ke sel untuk rincian.
+- Mengikuti pilihan Tahun. Berkas yang diubah: `index.html` (versi 9.34), `sw.js` (cache v74).
