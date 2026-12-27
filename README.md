@@ -470,3 +470,9 @@ dicabut; ikon kaca bening & notifikasi v7.9 tetap. Riwayat versi tersebut tetap 
 - Kartu Main Menu tidak lagi putih→emerald: kini **kartu kaca gelap** (blur 16px, garis tepi tipis) dengan cahaya ungu di kiri atas & cyan di kanan bawah, sama seperti latar utama aplikasi.
 - Setiap ikon duduk di **wadah kaca bersudut bulat** (60px) dengan bayangan lembut; saat disentuh/hover tepi wadah menyala cyan. Label berwarna terang, lencana merah bercahaya.
 - Berkas yang diubah: `index.html` (versi 9.26), `sw.js` (cache v66).
+
+## Pembaruan v9.27 — Main Menu dihapus, Beranda kembali seperti v9.24
+
+- Bagian **Main Menu** (v9.25–v9.26) dihapus. Beranda kembali ke tampilan sebelumnya: kartu **Approval** dan kartu **Riwayat Pemakaian** di bawah banner checklist, serta deret tombol **Pemakaian / Riwayat / Notifikasi** di bawah.
+- Fitur lain tetap: tanda Online di pojok kanan atas, History update stok di Profil, dsb.
+- Berkas yang diubah: `index.html` (= isi v9.24, versi 9.27), `sw.js` (cache v67).
