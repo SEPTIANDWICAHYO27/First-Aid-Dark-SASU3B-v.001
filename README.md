@@ -457,3 +457,10 @@ dicabut; ikon kaca bening & notifikasi v7.9 tetap. Riwayat versi tersebut tetap 
 - Daftar *Waktu & sinkronisasi* (sumber waktu, waktu sekarang, selisih jam, kalibrasi, data sheet ditarik, status backend, antrean) dihapus dari Profil. Status koneksi & antrean cukup dilihat dari tanda **Online** di pojok kanan atas; ketuk untuk sinkron.
 - Jam tetap dikalibrasi otomatis ke server Google Sheets di latar belakang. Pesan galat backend tetap muncul bila sesi gagal.
 - Berkas yang diubah: `index.html` (versi 9.24), `sw.js` (cache v64).
+
+## Pembaruan v9.25 — Main Menu (gradasi putih → hijau emerald)
+
+- Beranda kini punya bagian **Main Menu**: kartu bergradasi putih → hijau emerald berisi 9 petak ikon ilustrasi (3×3): Update Stok, Update Kadaluwarsa, Kotak P3K, Approval (akun User: Profil Saya), Daftar Belanja, Riwayat Pemakaian, Riwayat Aktivitas, Dokumen, Notifikasi.
+- **Lencana merah** berangka pada ikon: Approval (pengajuan menunggu), Daftar Belanja (barang perlu dibeli), Update Kadaluwarsa (barang < 30 hari / lewat), Notifikasi.
+- Menggantikan kartu Approval, kartu Riwayat Pemakaian, dan deret tombol Pemakaian/Riwayat/Notifikasi di bawah Beranda.
+- Berkas yang diubah: `index.html` (versi 9.25), `sw.js` (cache v65).
