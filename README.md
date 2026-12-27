@@ -484,3 +484,12 @@ dicabut; ikon kaca bening & notifikasi v7.9 tetap. Riwayat versi tersebut tetap 
 - Isi kartu: ringkasan **bulan ini** (kotak lengkap / total) dan **rata-rata** kelengkapan setahun; grafik kolom Jan–Des bertumpuk (lengkap/sebagian/belum) dengan label "7/9" dan bulan berjalan menyala cyan; matriks **per kotak** × 12 bulan dengan jumlah bulan lengkap tiap kotak.
 - Mengikuti pilihan Tahun. Tombol **Update stok** membuka layar opname. Tombol Update kadaluwarsa tetap tersedia di tab **Kotak**.
 - Berkas yang diubah: `index.html` (versi 9.28), `sw.js` (cache v68).
+
+## Pembaruan v9.29 — Status kelengkapan lebih informatif
+
+- **Ringkasan bahasa biasa** untuk bulan terpilih: cincin persentase, kalimat "4 dari 9 kotak sudah lengkap. 5 kotak masih perlu dilengkapi.", dan tren dibanding bulan sebelumnya (▲ naik / ▼ turun / = sama).
+- **Empat angka**: Lengkap · Foto belum · Stok belum · Belum keduanya (status "sebagian" kini dipisah sesuai yang kurang).
+- **Bulan bisa diketuk** pada grafik untuk melihat rinciannya.
+- **Daftar "Perlu dilengkapi"**: setiap kotak yang belum lengkap, apa yang kurang (foto / update stok / keduanya), lokasi & PIC; tombol **Lengkapi** (bulan berjalan) langsung membuka Update stok kotak tersebut. Kotak yang sudah lengkap diringkas dalam satu baris.
+- **Riwayat per kotak** memakai tanda huruf selain warna: ✓ lengkap, **S** baru stok (foto belum), **F** baru foto (stok belum), kosong = belum keduanya; keterangan lengkap di bawahnya.
+- Berkas yang diubah: `index.html` (versi 9.29), `sw.js` (cache v69).
