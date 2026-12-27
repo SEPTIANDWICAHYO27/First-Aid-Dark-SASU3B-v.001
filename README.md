@@ -500,3 +500,9 @@ dicabut; ikon kaca bening & notifikasi v7.9 tetap. Riwayat versi tersebut tetap 
 - Tiap batang = semua kotak pada bulan itu, dibagi **hijau `#4f9d84` lengkap** (stok + foto), **kuning `#d8a54a` sebagian** (salah satu), **merah `#e0637f` belum**. Bulan yang belum tiba tampil sebagai garis tipis. Tautan **Update stok** di kanan judul.
 - Ringkasan, daftar "Perlu dilengkapi", dan matriks per kotak dari v9.29 dihapus.
 - Berkas yang diubah: `index.html` (versi 9.30), `sw.js` (cache v70).
+
+## Pembaruan v9.31 — Grafik timeline kelengkapan warna neon
+
+- Batang Timeline status kelengkapan memakai warna **neon bercahaya**: hijau neon `#00FFA3` (lengkap), kuning neon `#FFE600` (sebagian), merah-pink neon `#FF2E63` (belum), dengan gradasi & glow. Segmen dipisah celah tipis, sudut sedikit membulat.
+- Bulan berjalan berlabel cyan; bulan yang belum tiba tampil sebagai garis cyan tipis. Keterangan warna ikut bercahaya.
+- Berkas yang diubah: `index.html` (versi 9.31), `sw.js` (cache v71).
