@@ -438,3 +438,10 @@ dicabut; ikon kaca bening & notifikasi v7.9 tetap. Riwayat versi tersebut tetap 
 - Tiap baris: nomor kotak, bulan, isi update (jumlah stok & expired date), tanda **+ Foto** bila update menyertakan foto, nama petugas, dan waktu. Tampil 8 baris, tombol "Tampilkan … lagi" untuk berikutnya.
 - Tidak perlu perubahan Apps Script atau sheet.
 - Berkas yang diubah: `index.html` (versi 9.21), `sw.js` (cache v61).
+
+## Pembaruan v9.22 — tanda "Online" yang bisa diketuk
+
+- Tombol **Sinkronkan jam & data sekarang** dan **Hubungkan ulang backend & kirim antrean** di Profil diganti satu tanda berbentuk pil di kanan judul *Waktu & sinkronisasi*: ikon Wi-Fi + **Online**.
+- Sekali ketuk: sinkron jam dari server, tarik ulang data Google Sheets, hubungkan ulang sesi backend, lalu kirim antrean yang tertunda.
+- Warna mengikuti keadaan: hijau **Online**, kuning **Online · n antrean** bila ada kiriman tertunda, cyan **Menyinkron…** saat proses, merah **Offline** bila tidak ada internet (berubah otomatis saat koneksi putus/tersambung).
+- Berkas yang diubah: `index.html` (versi 9.22), `sw.js` (cache v62).
