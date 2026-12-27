@@ -524,3 +524,10 @@ dicabut; ikon kaca bening & notifikasi v7.9 tetap. Riwayat versi tersebut tetap 
 - Kartu baru **Status pengecekan tiap kotak** di Beranda, di bawah Timeline status kelengkapan (gaya & warna neon sama).
 - Satu baris per kotak × 12 bulan: **hijau neon** lengkap (stok + foto), **kuning neon** sebagian (baru stok atau baru foto), **merah neon** belum dicek, garis putus-putus untuk bulan yang belum tiba. Nomor kotak berwarna sesuai status bulan berjalan; angka di kanan = jumlah bulan lengkap (mis. 7/12). Sentuh lama / arahkan mouse ke sel untuk rincian.
 - Mengikuti pilihan Tahun. Berkas yang diubah: `index.html` (versi 9.34), `sw.js` (cache v74).
+
+## Pembaruan v9.35 — Timeline status stok per bulan
+
+- Kartu **Timeline status kelengkapan** di Beranda diganti **Timeline status stok** (bentuk & warna neon sama). Kartu *Status pengecekan tiap kotak* di bawahnya tetap.
+- Tiap batang bulan = semua baris stok (semua barang di semua kotak) dibandingkan dengan kolom **Ketentuan stok**: **hijau neon aman** (stok ≥ ketentuan), **kuning neon kurang** (0 < stok < ketentuan), **merah neon kosong** (stok 0), **abu putus-putus belum diisi** (bulan itu belum ada update stok).
+- Kalimat ringkas bulan berjalan di bawah judul, mis. "Desember: 161 aman · 3 kurang · 5 kosong · 29 belum diisi (dari 198 baris stok)". Sentuh lama / arahkan mouse ke batang untuk angka bulan lain. Tautan **Update stok**.
+- Berkas yang diubah: `index.html` (versi 9.35), `sw.js` (cache v75).
