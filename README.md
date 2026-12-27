@@ -464,3 +464,9 @@ dicabut; ikon kaca bening & notifikasi v7.9 tetap. Riwayat versi tersebut tetap 
 - **Lencana merah** berangka pada ikon: Approval (pengajuan menunggu), Daftar Belanja (barang perlu dibeli), Update Kadaluwarsa (barang < 30 hari / lewat), Notifikasi.
 - Menggantikan kartu Approval, kartu Riwayat Pemakaian, dan deret tombol Pemakaian/Riwayat/Notifikasi di bawah Beranda.
 - Berkas yang diubah: `index.html` (versi 9.25), `sw.js` (cache v65).
+
+## Pembaruan v9.26 — Main Menu menyatu dengan tema gelap futuristik
+
+- Kartu Main Menu tidak lagi putih→emerald: kini **kartu kaca gelap** (blur 16px, garis tepi tipis) dengan cahaya ungu di kiri atas & cyan di kanan bawah, sama seperti latar utama aplikasi.
+- Setiap ikon duduk di **wadah kaca bersudut bulat** (60px) dengan bayangan lembut; saat disentuh/hover tepi wadah menyala cyan. Label berwarna terang, lencana merah bercahaya.
+- Berkas yang diubah: `index.html` (versi 9.26), `sw.js` (cache v66).
