@@ -476,3 +476,11 @@ dicabut; ikon kaca bening & notifikasi v7.9 tetap. Riwayat versi tersebut tetap 
 - Bagian **Main Menu** (v9.25–v9.26) dihapus. Beranda kembali ke tampilan sebelumnya: kartu **Approval** dan kartu **Riwayat Pemakaian** di bawah banner checklist, serta deret tombol **Pemakaian / Riwayat / Notifikasi** di bawah.
 - Fitur lain tetap: tanda Online di pojok kanan atas, History update stok di Profil, dsb.
 - Berkas yang diubah: `index.html` (= isi v9.24, versi 9.27), `sw.js` (cache v67).
+
+## Pembaruan v9.28 — Timeline status kelengkapan kotak P3K per bulan
+
+- Kartu **Timeline kedaluwarsa** di Beranda diganti **Timeline status kelengkapan kotak P3K per bulan** (kartu kaca gelap, aksen emerald & cyan).
+- Status per kotak per bulan memakai aturan aplikasi: **Lengkap** = stok + foto, **Sebagian** = salah satu, **Belum** = tidak diisi; bulan yang belum tiba bertanda *Belum periode* (garis putus-putus).
+- Isi kartu: ringkasan **bulan ini** (kotak lengkap / total) dan **rata-rata** kelengkapan setahun; grafik kolom Jan–Des bertumpuk (lengkap/sebagian/belum) dengan label "7/9" dan bulan berjalan menyala cyan; matriks **per kotak** × 12 bulan dengan jumlah bulan lengkap tiap kotak.
+- Mengikuti pilihan Tahun. Tombol **Update stok** membuka layar opname. Fitur Update kadaluwarsa tetap tersedia dari kartu Kedaluwarsa & halaman kotak.
+- Berkas yang diubah: `index.html` (versi 9.28), `sw.js` (cache v68).
