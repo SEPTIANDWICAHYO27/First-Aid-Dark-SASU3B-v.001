@@ -513,3 +513,8 @@ dicabut; ikon kaca bening & notifikasi v7.9 tetap. Riwayat versi tersebut tetap 
 - Sumber: sheet **Log** aksi `Update stok` — kotak & bulan dari kolom Detail ("Kotak 474 · November 2026 · …"), tanggal dari kolom Waktu. Bila Log tidak mencatat tetapi Checklist bulan itu terisi, kotak tetap dihitung sudah dicek (tanda ✓ tanpa tanggal).
 - Isi: kalimat ringkas bulan berjalan ("Desember: 5 dari 9 kotak sudah dicek · 5 kali pengecekan · belum: 506, 475, …"); grafik batang neon Jan–Des jumlah kotak dicek (label "5/9", merah bila 0); matriks per kotak × bulan berisi **tanggal pengecekan terakhir** (cyan), ungu bila dicek lebih dari sekali, kotak merah bila belum dicek, garis putus-putus untuk bulan yang belum tiba; jumlah bulan dicek per kotak. Tautan **Riwayat** ke halaman riwayat aktivitas.
 - Berkas yang diubah: `index.html` (versi 9.32), `sw.js` (cache v72).
+
+## Pembaruan v9.33 — kartu Monitoring pengecekan dihapus
+
+- Kartu **Monitoring pengecekan kotak P3K** (v9.32) dihapus dari Beranda beserta perhitungannya. Timeline status kelengkapan (neon) dan kartu lain tetap.
+- Berkas yang diubah: `index.html` (versi 9.33), `sw.js` (cache v73).
