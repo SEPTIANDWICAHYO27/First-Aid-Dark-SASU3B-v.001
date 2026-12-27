@@ -482,5 +482,5 @@ dicabut; ikon kaca bening & notifikasi v7.9 tetap. Riwayat versi tersebut tetap 
 - Kartu **Timeline kedaluwarsa** di Beranda diganti **Timeline status kelengkapan kotak P3K per bulan** (kartu kaca gelap, aksen emerald & cyan).
 - Status per kotak per bulan memakai aturan aplikasi: **Lengkap** = stok + foto, **Sebagian** = salah satu, **Belum** = tidak diisi; bulan yang belum tiba bertanda *Belum periode* (garis putus-putus).
 - Isi kartu: ringkasan **bulan ini** (kotak lengkap / total) dan **rata-rata** kelengkapan setahun; grafik kolom Jan–Des bertumpuk (lengkap/sebagian/belum) dengan label "7/9" dan bulan berjalan menyala cyan; matriks **per kotak** × 12 bulan dengan jumlah bulan lengkap tiap kotak.
-- Mengikuti pilihan Tahun. Tombol **Update stok** membuka layar opname. Fitur Update kadaluwarsa tetap tersedia dari kartu Kedaluwarsa & halaman kotak.
+- Mengikuti pilihan Tahun. Tombol **Update stok** membuka layar opname. Tombol Update kadaluwarsa tetap tersedia di tab **Kotak**.
 - Berkas yang diubah: `index.html` (versi 9.28), `sw.js` (cache v68).
