@@ -493,3 +493,10 @@ dicabut; ikon kaca bening & notifikasi v7.9 tetap. Riwayat versi tersebut tetap 
 - **Daftar "Perlu dilengkapi"**: setiap kotak yang belum lengkap, apa yang kurang (foto / update stok / keduanya), lokasi & PIC; tombol **Lengkapi** (bulan berjalan) langsung membuka Update stok kotak tersebut. Kotak yang sudah lengkap diringkas dalam satu baris.
 - **Riwayat per kotak** memakai tanda huruf selain warna: ✓ lengkap, **S** baru stok (foto belum), **F** baru foto (stok belum), kosong = belum keduanya; keterangan lengkap di bawahnya.
 - Berkas yang diubah: `index.html` (versi 9.29), `sw.js` (cache v69).
+
+## Pembaruan v9.30 — Timeline status kelengkapan bergaya Timeline kedaluwarsa
+
+- Kartu status kelengkapan di Beranda kembali ke bentuk & warna **Timeline kedaluwarsa** sebelumnya: kartu bergaris sudut, batang kecil Jan–Des, keterangan tiga warna yang sama.
+- Tiap batang = semua kotak pada bulan itu, dibagi **hijau `#4f9d84` lengkap** (stok + foto), **kuning `#d8a54a` sebagian** (salah satu), **merah `#e0637f` belum**. Bulan yang belum tiba tampil sebagai garis tipis. Tautan **Update stok** di kanan judul.
+- Ringkasan, daftar "Perlu dilengkapi", dan matriks per kotak dari v9.29 dihapus.
+- Berkas yang diubah: `index.html` (versi 9.30), `sw.js` (cache v70).
