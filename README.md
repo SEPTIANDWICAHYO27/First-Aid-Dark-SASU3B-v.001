@@ -506,3 +506,10 @@ dicabut; ikon kaca bening & notifikasi v7.9 tetap. Riwayat versi tersebut tetap 
 - Batang Timeline status kelengkapan memakai warna **neon bercahaya**: hijau neon `#00FFA3` (lengkap), kuning neon `#FFE600` (sebagian), merah-pink neon `#FF2E63` (belum), dengan gradasi & glow. Segmen dipisah celah tipis, sudut sedikit membulat.
 - Bulan berjalan berlabel cyan; bulan yang belum tiba tampil sebagai garis cyan tipis. Keterangan warna ikut bercahaya.
 - Berkas yang diubah: `index.html` (versi 9.31), `sw.js` (cache v71).
+
+## Pembaruan v9.32 — Monitoring pengecekan kotak P3K per bulan
+
+- Kartu baru **Monitoring pengecekan kotak P3K** di Beranda, di bawah Timeline status kelengkapan (gaya kartu sama, warna neon cyan/ungu).
+- Sumber: sheet **Log** aksi `Update stok` — kotak & bulan dari kolom Detail ("Kotak 474 · November 2026 · …"), tanggal dari kolom Waktu. Bila Log tidak mencatat tetapi Checklist bulan itu terisi, kotak tetap dihitung sudah dicek (tanda ✓ tanpa tanggal).
+- Isi: kalimat ringkas bulan berjalan ("Desember: 5 dari 9 kotak sudah dicek · 5 kali pengecekan · belum: 506, 475, …"); grafik batang neon Jan–Des jumlah kotak dicek (label "5/9", merah bila 0); matriks per kotak × bulan berisi **tanggal pengecekan terakhir** (cyan), ungu bila dicek lebih dari sekali, kotak merah bila belum dicek, garis putus-putus untuk bulan yang belum tiba; jumlah bulan dicek per kotak. Tautan **Riwayat** ke halaman riwayat aktivitas.
+- Berkas yang diubah: `index.html` (versi 9.32), `sw.js` (cache v72).
